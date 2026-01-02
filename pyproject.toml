@@ -1,0 +1,19 @@
+[project]
+name = "agentic-prisma"
+version = "0.1.0"
+description = "LangGraph-based PRISMA literature review pipeline."
+readme = "README.md"
+authors = [{ name = "Caio Rhoden" }]
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=0.2.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.4",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
